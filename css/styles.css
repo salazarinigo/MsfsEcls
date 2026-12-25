@@ -62,8 +62,10 @@ progress{width:100%;accent-color:#4bc58a;height:12px}
 #sbAge[data-level=aging]{color:#f4d36c;background:#3b321c}
 #sbAge[data-level=stale]{color:#ff9292;background:#40252a}
 #sbAge[data-level=unknown]{color:#aabac7;background:#263847}
-.page:has(>.menu)>.tile{margin:9px 0;min-height:60px}
-.page:has(>.menu)>.reference-tile>span{margin-left:auto;color:#aabac7}
+.page:has(>.menu)>.tile,
+#a320flows>.tile{margin:9px 0;min-height:60px}
+.page:has(>.menu)>.reference-tile>span,
+#a320flows>.reference-tile>span{margin-left:auto;color:#aabac7}
 .page:has(>.menu)>.menu>.tile{min-width:0}
 .page:has(>.menu)>.menu>.reset{flex-shrink:0}
 .reference-details{margin:9px 0}
