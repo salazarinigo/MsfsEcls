@@ -1,0 +1,97 @@
+<section id="a320flows" class="page"><a class="nav" href="#a320">‹ A320</a><h1>FLOWS</h1><p>Captain = CM1 / PF · First Officer = CM2 / PM</p><p class="source">Simulation reference: FS2Crew phase structure and triggers; task allocation adapted from A320 Normal Procedures (TheAirlinePilots.com, 20 MAR 2026). FO tasks are reference duties, not verified FS2Crew automation. Normal two-engine taxi assumed.</p><a class="tile reference-tile" href="#a320flow0">PRELIMINARY COCKPIT PREPARATION<span aria-hidden="true">›</span></a>
+<a class="tile reference-tile" href="#a320flow1">COCKPIT PREPARATION<span aria-hidden="true">›</span></a>
+<a class="tile reference-tile" href="#a320flow2">BEFORE START<span aria-hidden="true">›</span></a>
+<a class="tile reference-tile" href="#a320flow3">AFTER START<span aria-hidden="true">›</span></a>
+<a class="tile reference-tile" href="#a320flow4">TAXI<span aria-hidden="true">›</span></a>
+<a class="tile reference-tile" href="#a320flow5">LINE-UP<span aria-hidden="true">›</span></a>
+<a class="tile reference-tile" href="#a320flow6">ACCELERATION<span aria-hidden="true">›</span></a>
+<a class="tile reference-tile" href="#a320flow7">CLIMB 10,000 FT<span aria-hidden="true">›</span></a>
+<a class="tile reference-tile" href="#a320flow8">DESCENT 10,000 FT<span aria-hidden="true">›</span></a>
+<a class="tile reference-tile" href="#a320flow9">AFTER LANDING<span aria-hidden="true">›</span></a>
+<a class="tile reference-tile" href="#a320flow10">PARKING<span aria-hidden="true">›</span></a><p class="source"><a href="https://fs2crew.gitbook.io/fs2crew-generation-ai-documentation/fs2crew-ai-product-guides/airbus-products-fbw-a32nx-fenix-airbus/flows">FS2Crew official flows ↗</a></p></section>
+
+<section id="a320flow0" class="page"><a class="nav" href="#a320flows">‹ A320 / Flows</a><h1>PRELIMINARY COCKPIT PREPARATION</h1><p>Trigger: Start Pre-Flight Events</p><h2 style="font-size:18px;color:#9ed4fa">CAPTAIN · CM1 / PF</h2><div class="item" style="cursor:default"><span>Set cockpit lighting and initialize EFB.</span></div>
+<div class="item" style="cursor:default"><span>Review recalled ECAM warnings, technical status, MEL/CDL and QRH; accept aircraft.</span></div>
+<div class="item" style="cursor:default"><span>Prepare preliminary takeoff performance and charts.</span></div>
+<h2 style="font-size:18px;color:#9ed4fa">FIRST OFFICER · CM2 / PM</h2><div class="item" style="cursor:default"><span>Check weather radar, engine masters/mode, gear lever and wipers.</span></div>
+<div class="item" style="cursor:default"><span>Check batteries and establish electrical power.</span></div>
+<div class="item" style="cursor:default"><span>Set RMP/ACP; perform APU fire test and start APU as required.</span></div>
+<div class="item" style="cursor:default"><span>Set ADIRS to NAV.</span></div>
+<div class="item" style="cursor:default"><span>Check ECAM oil, hydraulic and oxygen indications; verify flight control configuration and parking/alternate brakes; inspect emergency equipment and circuit breakers.</span></div>
+<div class="item" style="cursor:default"><span>Participate in EFB, aircraft acceptance and preliminary performance checks.</span></div>
+<p class="source">A320 Normal Procedures · pp. 2–5. FO automation not verified.</p></section>
+
+<section id="a320flow1" class="page"><a class="nav" href="#a320flows">‹ A320 / Flows</a><h1>COCKPIT PREPARATION</h1><p>Trigger: Departure Brief / preflight timer</p><h2 style="font-size:18px;color:#9ed4fa">CAPTAIN · CM1 / PF</h2><div class="item" style="cursor:default"><span>Prepare FMS navigation and performance data; enter weights after other entries.</span></div>
+<div class="item" style="cursor:default"><span>Check IRS alignment and aircraft position, altimeters, departure route and performance.</span></div>
+<div class="item" style="cursor:default"><span>Conduct departure and emergency briefing; cross-check aircraft systems.</span></div>
+<h2 style="font-size:18px;color:#9ed4fa">FIRST OFFICER · CM2 / PM</h2><div class="item" style="cursor:default"><span>Cross-check FMS and takeoff performance, including EFB versus MCDU green dot.</span></div>
+<div class="item" style="cursor:default"><span>Check oxygen, ECAM status and landing elevation AUTO; cross-check altimeters and departure briefing.</span></div>
+<p class="source">A320 Normal Procedures · pp. 8–11. FO automation not verified. The detailed role labels in the cockpit preparation diagram (p. 8) are not fully legible; only supported summary items are included.</p></section>
+
+<section id="a320flow2" class="page"><a class="nav" href="#a320flows">‹ A320 / Flows</a><h1>BEFORE START</h1><p>Trigger: Pushback/start clearance</p><h2 style="font-size:18px;color:#9ed4fa">CAPTAIN · CM1 / PF</h2><div class="item" style="cursor:default"><span>Adjust seat; cross-check fuel and load sheet; enter final weights and takeoff data.</span></div>
+<div class="item" style="cursor:default"><span>Select PERF TO; beacon ON; check windows/doors, thrust levers IDLE and accumulator pressure.</span></div>
+<div class="item" style="cursor:default"><span>Confirm NWS disconnect indication when towing; operate parking brake as directed by ground crew.</span></div>
+<h2 style="font-size:18px;color:#9ed4fa">FIRST OFFICER · CM2 / PM</h2><div class="item" style="cursor:default"><span>Cross-check fuel, load sheet and final performance; select F-PLN.</span></div>
+<div class="item" style="cursor:default"><span>Request external power and ground air disconnection.</span></div>
+<div class="item" style="cursor:default"><span>Obtain clearance; set transponder as required; check doors and announce cabin preparation.</span></div>
+<div class="item" style="cursor:default"><span>Note off-block time and start clock; cross-check slides armed.</span></div>
+<p class="source">A320 Normal Procedures · pp. 12–13. FO automation not verified.</p></section>
+
+<section id="a320flow3" class="page"><a class="nav" href="#a320flows">‹ A320 / Flows</a><h1>AFTER START</h1><p>Trigger: Both engines started; ENG MODE NORM</p><h2 style="font-size:18px;color:#9ed4fa">CAPTAIN · CM1 / PF</h2><div class="item" style="cursor:default"><span>Check idle parameters; ENG MODE NORM.</span></div>
+<div class="item" style="cursor:default"><span>APU BLEED OFF; engine/wing anti-ice as required; APU master OFF if not required.</span></div>
+<div class="item" style="cursor:default"><span>Check ECAM status and NWS disconnect memo; coordinate ground crew disconnection.</span></div>
+<h2 style="font-size:18px;color:#9ed4fa">FIRST OFFICER · CM2 / PM</h2><div class="item" style="cursor:default"><span>Arm ground spoilers.</span></div>
+<div class="item" style="cursor:default"><span>Reset rudder trim and verify neutral.</span></div>
+<div class="item" style="cursor:default"><span>Set takeoff flaps and pitch trim.</span></div>
+<p class="source">A320 Normal Procedures · pp. 16–17. FO automation not verified.</p></section>
+
+<section id="a320flow4" class="page"><a class="nav" href="#a320flows">‹ A320 / Flows</a><h1>TAXI</h1><p>Trigger: CM2 flight control check completed</p><h2 style="font-size:18px;color:#9ed4fa">CAPTAIN · CM1 / PF</h2><div class="item" style="cursor:default"><span>Perform physical flight control check; if moving in Fenix, press PEDAL DISC and press again after check with pedals neutral.</span></div>
+<div class="item" style="cursor:default"><span>Set taxi/turnoff lights; check left side clear; release parking brake and perform brake check.</span></div>
+<div class="item" style="cursor:default"><span>Cross-check PFD/ND and departure briefing.</span></div>
+<h2 style="font-size:18px;color:#9ed4fa">FIRST OFFICER · CM2 / PM</h2><div class="item" style="cursor:default"><span>Obtain taxi clearance; check right side clear; confirm brake pressure zero.</span></div>
+<div class="item" style="cursor:default"><span>Set brake fans as required; confirm ATC clearance, FMS departure and FCU settings; both FDs ON.</span></div>
+<div class="item" style="cursor:default"><span>Set autobrake MAX, transponder, engine mode, radar and predictive windshear as required.</span></div>
+<div class="item" style="cursor:default"><span>Perform TO CONFIG test and check takeoff memo has no blue items; confirm cabin ready.</span></div>
+<p class="source">A320 Normal Procedures · pp. 18–19. FO automation not verified.</p></section>
+
+<section id="a320flow5" class="page"><a class="nav" href="#a320flows">‹ A320 / Flows</a><h1>LINE-UP</h1><p>Trigger: Takeoff clearance / voice command</p><h2 style="font-size:18px;color:#9ed4fa">CAPTAIN · CM1 / PF</h2><div class="item" style="cursor:default"><span>Confirm runway and approach path clear; strobes ON.</span></div>
+<div class="item" style="cursor:default"><span>Set nose, turnoff and landing lights for takeoff; stow sliding table.</span></div>
+<h2 style="font-size:18px;color:#9ed4fa">FIRST OFFICER · CM2 / PM</h2><div class="item" style="cursor:default"><span>Check brake fans; obtain lineup clearance; set TCAS TA or TA/RA.</span></div>
+<div class="item" style="cursor:default"><span>Set packs as required; advise cabin crew to take seats; stow sliding table.</span></div>
+<p class="source">A320 Normal Procedures · pp. 24–25. FO automation not verified.</p></section>
+
+<section id="a320flow6" class="page"><a class="nav" href="#a320flows">‹ A320 / Flows</a><h1>ACCELERATION</h1><p>Trigger: Flaps Up command</p><h2 style="font-size:18px;color:#9ed4fa">CAPTAIN · CM1 / PF</h2><div class="item" style="cursor:default"><span>At thrust reduction altitude select CL thrust; monitor acceleration and FMA.</span></div>
+<div class="item" style="cursor:default"><span>Order flaps retraction at appropriate speeds.</span></div>
+<h2 style="font-size:18px;color:#9ed4fa">FIRST OFFICER · CM2 / PM</h2><div class="item" style="cursor:default"><span>Select flaps as ordered; at clean configuration disarm spoilers and set exterior lights.</span></div>
+<div class="item" style="cursor:default"><span>Restore packs if applicable; set TCAS TA/RA, engine mode, APU and anti-ice as required.</span></div>
+<p class="source">A320 Normal Procedures · pp. 25–26. FO automation not verified.</p></section>
+
+<section id="a320flow7" class="page"><a class="nav" href="#a320flows">‹ A320 / Flows</a><h1>CLIMB 10,000 FT</h1><p>Trigger: Climbing through 10,000 ft</p><h2 style="font-size:18px;color:#9ed4fa">CAPTAIN · CM1 / PF</h2><div class="item" style="cursor:default"><span>Call ten thousand feet checks; set EFIS CSTR/ARPT and adjust weather radar as required.</span></div>
+<h2 style="font-size:18px;color:#9ed4fa">FIRST OFFICER · CM2 / PM</h2><div class="item" style="cursor:default"><span>Call ten thousand feet; retract landing lights; seat belts as required.</span></div>
+<div class="item" style="cursor:default"><span>Select EFIS ARPT; review ECAM memo and pressurization.</span></div>
+<div class="item" style="cursor:default"><span>Clear manually tuned VORs; copy active flight plan to secondary as required; check OPT/MAX altitude.</span></div>
+<div class="item" style="cursor:default"><span>Select weather radar instead of terrain at 10,000 ft or higher MSA.</span></div>
+<p class="source">A320 Normal Procedures · pp. 28. FO automation not verified.</p></section>
+
+<section id="a320flow8" class="page"><a class="nav" href="#a320flows">‹ A320 / Flows</a><h1>DESCENT 10,000 FT</h1><p>Trigger: Descending through 10,000 ft</p><h2 style="font-size:18px;color:#9ed4fa">CAPTAIN · CM1 / PF</h2><div class="item" style="cursor:default"><span>Call ten thousand feet checks; select EFIS CSTR and LS as required; check navigation accuracy.</span></div>
+<h2 style="font-size:18px;color:#9ed4fa">FIRST OFFICER · CM2 / PM</h2><div class="item" style="cursor:default"><span>Call ten thousand feet; set landing lights and seat belts ON.</span></div>
+<div class="item" style="cursor:default"><span>Select EFIS CSTR and LS as required; verify selected radio navigation aids and identification.</span></div>
+<div class="item" style="cursor:default"><span>Set engine mode as required; terrain display as appropriate to MSA and navigation accuracy.</span></div>
+<p class="source">A320 Normal Procedures · pp. 34. FO automation not verified.</p></section>
+
+<section id="a320flow9" class="page"><a class="nav" href="#a320flows">‹ A320 / Flows</a><h1>AFTER LANDING</h1><p>Trigger: Captain disarms ground spoilers</p><h2 style="font-size:18px;color:#9ed4fa">CAPTAIN · CM1 / PF</h2><div class="item" style="cursor:default"><span>Disarm ground spoilers after vacating runway; set exterior lights (strobes AUTO, landing lights retract, others as required).</span></div>
+<div class="item" style="cursor:default"><span>Verify radar and predictive windshear OFF.</span></div>
+<h2 style="font-size:18px;color:#9ed4fa">FIRST OFFICER · CM2 / PM</h2><div class="item" style="cursor:default"><span>Radar and predictive windshear OFF; engine mode NORM.</span></div>
+<div class="item" style="cursor:default"><span>Retract flaps subject to icing/temperature restrictions; TCAS standby and ATC as required.</span></div>
+<div class="item" style="cursor:default"><span>Start APU as required; set anti-ice as required; check brake temperatures.</span></div>
+<p class="source">A320 Normal Procedures · pp. 45. FO automation not verified.</p></section>
+
+<section id="a320flow10" class="page"><a class="nav" href="#a320flows">‹ A320 / Flows</a><h1>PARKING</h1><p>Trigger: Parking brake SET / seat belts OFF</p><h2 style="font-size:18px;color:#9ed4fa">CAPTAIN · CM1 / PF</h2><div class="item" style="cursor:default"><span>Check accumulator pressure, set parking brake and check brake pressure.</span></div>
+<div class="item" style="cursor:default"><span>Yellow electric pump OFF if used; shut down engines after cooling period.</span></div>
+<div class="item" style="cursor:default"><span>After spool-down, beacon and wing lights OFF; other exterior lights as required; seat belts OFF.</span></div>
+<div class="item" style="cursor:default"><span>Confirm chocks; parking brake as required.</span></div>
+<h2 style="font-size:18px;color:#9ed4fa">FIRST OFFICER · CM2 / PM</h2><div class="item" style="cursor:default"><span>Anti-ice OFF; APU bleed ON when available or external power ON if required.</span></div>
+<div class="item" style="cursor:default"><span>Monitor engine shutdown; advise cabin crew to disarm slides and cross-check.</span></div>
+<div class="item" style="cursor:default"><span>Fuel pumps OFF; ATC standby; brake fans as required.</span></div>
+<div class="item" style="cursor:default"><span>Check IRS performance, fuel quantity and ECAM status; dim displays as appropriate.</span></div>
+<p class="source">A320 Normal Procedures · pp. 47. FO automation not verified.</p></section>
