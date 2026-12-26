@@ -1,5 +1,5 @@
 // Load fragments in original order before initializing UI.
-(async function(){const version='2.52';const fragments=[
+(async function(){const version='2.53';const fragments=[
   "./data/home.html",
   "./data/a320.html",
   "./data/trim.html",
