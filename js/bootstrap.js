@@ -1,5 +1,5 @@
 // Load fragments in original order before initializing UI.
-(async function(){const version='2.54';const fragments=[
+(async function(){const version='2.55';const fragments=[
   "./data/home.html",
   "./data/a320.html",
   "./data/trim.html",
@@ -26,4 +26,4 @@
   "./data/readmeConcFs.html",
   "./data/a320flows.html",
   "./data/fs2a320.html"
-];const status=document.getElementById('app-loading');try{const html=await Promise.all(fragments.map(async path=>{const r=await fetch(path+'?v='+version);if(!r.ok)throw Error(path+' HTTP '+r.status);return r.text()}));status.insertAdjacentHTML('afterend',html.join('\n'));for(const name of ['storage','app','checklist','images','simbrief'])await new Promise((resolve,reject)=>{const script=document.createElement('script');script.src='./js/'+name+'.js?v='+version;script.onload=resolve;script.onerror=()=>reject(Error(name));document.body.appendChild(script)});status.remove();}catch(e){status.textContent='Unable to load MSFS ECL. Please refresh. '+e.message;console.error(e)}})();
+];const status=document.getElementById('app-loading');try{const html=await Promise.all(fragments.map(async path=>{const r=await fetch(path+'?v='+version);if(!r.ok)throw Error(path+' HTTP '+r.status);return r.text()}));status.insertAdjacentHTML('afterend',html.join('\n'));for(const name of ['storage','app','checklist','images','simbrief','start-sequences'])await new Promise((resolve,reject)=>{const script=document.createElement('script');script.src='./js/'+name+'.js?v='+version;script.onload=resolve;script.onerror=()=>reject(Error(name));document.body.appendChild(script)});status.remove();}catch(e){status.textContent='Unable to load MSFS ECL. Please refresh. '+e.message;console.error(e)}})();
